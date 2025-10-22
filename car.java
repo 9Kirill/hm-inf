@@ -1,4 +1,4 @@
-public class car {
+public class Car {
     private int id;
     private String brand;
     private String model;
@@ -7,7 +7,7 @@ public class car {
     private double price;
     private String regnumber;
 
-    public car(int id, String brand, String model, int year, String color, double price, String regnumber) {
+    public Car(int id, String brand, String model, int year, String color, double price, String regnumber) {
         this.id = id;
         this.brand = brand;
         this.model = model;
@@ -15,6 +15,7 @@ public class car {
         this.color = color;
         this.price = price;
         this.regnumber = regnumber;
+        
     }
     public int getId() {
         return id;
@@ -71,25 +72,4 @@ public class car {
         this.regnumber = regnumber;
         return null;
     }
-    
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 }
