@@ -37,14 +37,23 @@ public class Cache<T> {
         return items.isEmpty() ? null : items.getLast();
     }
 
+    public T getItemByIndex(int i){
+        if (i < 0 || i >= items.size()) {
+            return null;
+        }
+        return items.get(i);
+    }
+    
+     public int size() {
+        return items.size();
+    }
 
+    public boolean isEmpty() {
+        return items.isEmpty();
+    }
 
-
-
-
-
-
-
-
-
+    @Override
+    public String toString() {
+        return "Cache{size=" + items.size() + ", maxSize=" + maxSize + ", items=" + items + "}";
+    }
 }
