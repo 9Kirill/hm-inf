@@ -56,4 +56,30 @@ public class Cache<T> {
     public String toString() {
         return "Cache{size=" + items.size() + ", maxSize=" + maxSize + ", items=" + items + "}";
     }
+    public static void main(String[] args) {
+        System.out.println("Testing");
+        
+        Cache<Integer> cache = new Cache<>(3);
+        
+        System.out.println("\n1. add:");
+        cache.add(1);
+        cache.add(2);
+        cache.add(3);
+        System.out.println("After add 1,2,3: " + cache);
+        
+        cache.add(4);
+        System.out.println("After add 4: " + cache);
+        
+        System.out.println("\n2. Access methods:");
+        System.out.println("First element: " + cache.getFirst());
+        System.out.println("Last element: " + cache.getLast());
+        System.out.println("Element by index 1: " + cache.getItemByIndex(1));
+        
+        System.out.println("\n3. Checking and deleting:");
+        System.out.println("Element 2 exists: " + cache.exists(2));
+        System.out.println("Deleting an element 2: " + cache.remove(2));
+        System.out.println("After deletion: " + cache);
+        
+        System.out.println("\n Testing is completed");
+    }
 }
