@@ -12,8 +12,15 @@ public class Cache<T> {
         this.items = new LinkedList<>();
     }
 
-    
-
+    public void add(T item){
+        if (item == null){
+            throw new IllegalArgumentException("Элемент не может быть null");
+        }
+        items.addLast(item);
+        if (items.size() > maxSize){
+            items.removeFirst();
+        }
+    }
 
 
 
